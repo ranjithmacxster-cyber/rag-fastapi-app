@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
+pypdf
+requests
